@@ -10,7 +10,7 @@
 
 import { ethers } from "ethers";
 
-const RPC_URL = "https://polygon-rpc.com";
+const RPC_URL = "https://polygon-bor-rpc.publicnode.com";
 const CONTRACT_ADDRESS = "0xA3770c96d4FC0f5A3233432aCD48883B3c746383";
 
 const ROUNDS = [

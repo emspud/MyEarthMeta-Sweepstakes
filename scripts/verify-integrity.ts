@@ -12,7 +12,7 @@ import { ethers } from "ethers";
 import { MerkleTree } from "merkletreejs";
 import * as crypto from "crypto";
 
-const RPC_URL = "https://polygon-rpc.com";
+const RPC_URL = "https://polygon-bor-rpc.publicnode.com";
 const CONTRACT_ADDRESS = "0xA3770c96d4FC0f5A3233432aCD48883B3c746383";
 const IPFS_GATEWAY = "https://gateway.pinata.cloud/ipfs";
 
@@ -82,7 +82,8 @@ async function main() {
       allValid = false;
       continue;
     }
-    const entries: IpfsEntry[] = await response.json();
+    const ipfsData = await response.json();
+    const entries: IpfsEntry[] = Array.isArray(ipfsData) ? ipfsData : ipfsData.entries;
     console.log(`  Downloaded ${entries.length} entries`);
 
     // 3. Recompute Merkle root from entries
