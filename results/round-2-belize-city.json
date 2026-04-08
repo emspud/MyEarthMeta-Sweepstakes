@@ -1,0 +1,50 @@
+{
+  "roundNumber": 2,
+  "prize": "Belize City",
+  "network": "polygon",
+  "contract": {
+    "address": "0xA3770c96d4FC0f5A3233432aCD48883B3c746383",
+    "url": "https://polygonscan.com/address/0xA3770c96d4FC0f5A3233432aCD48883B3c746383"
+  },
+  "transactions": {
+    "createRound": {
+      "hash": "0x66099bf6c10a81ae3ffc454f40386c767ae72ac4f30f2d0fdf6d6081dedcecff",
+      "url": "https://polygonscan.com/tx/0x66099bf6c10a81ae3ffc454f40386c767ae72ac4f30f2d0fdf6d6081dedcecff"
+    },
+    "requestRandomness": {
+      "hash": "0x56180772f56a5a729f3553b8c6ac91fa96ad2d98e089f2143eceb4f40b5c94b7",
+      "url": "https://polygonscan.com/tx/0x56180772f56a5a729f3553b8c6ac91fa96ad2d98e089f2143eceb4f40b5c94b7"
+    },
+    "fulfillRandomness": {
+      "hash": "0x209411683311d518dc7a022a9c3cc1009ef8eaf69e17c75bef9d888c07f7adac",
+      "url": "https://polygonscan.com/tx/0x209411683311d518dc7a022a9c3cc1009ef8eaf69e17c75bef9d888c07f7adac"
+    },
+    "finalize": {
+      "hash": "0xad735473eec9d2868e14d81439c0d73711237ef8c4eee309fc1e070ae2df3ea7",
+      "url": "https://polygonscan.com/tx/0xad735473eec9d2868e14d81439c0d73711237ef8c4eee309fc1e070ae2df3ea7"
+    }
+  },
+  "merkleTree": {
+    "root": "0xc9655e4b3617bc916cbf219efdec715c8d6cfedf9f71939e717f9b93f7fdc517",
+    "totalEntries": 24139,
+    "ipfsCid": "bafybeid7uzxeh37lc3hlckipt5dceilmzs7w6ezmonrdl7cs32jczwml5e",
+    "ipfsUrl": "https://gateway.pinata.cloud/ipfs/bafybeid7uzxeh37lc3hlckipt5dceilmzs7w6ezmonrdl7cs32jczwml5e"
+  },
+  "winnerSelection": {
+    "vrfRandomness": "53708228562922357004698702670372099282920539681985959924513495529887188019385",
+    "winnerEntryId": 4019,
+    "formula": "winner_entry_id = randomness % total_entries",
+    "verification": "VERIFIED"
+  },
+  "winner": {
+    "participantId": "P-289506",
+    "emailHash": "0xd728c17e485580b8fdbdbfb8b134add1cfd726f66b4040c5fe660cb613cad361",
+    "walletHash": "0x3313928a6f81f3a375c9c59f54e62bd63e457860928108f9ae8bf3385ae5b175",
+    "source": "PAID",
+    "entryTimestamp": "2026-02-06T05:20:14.711Z"
+  },
+  "timestamps": {
+    "rootPublished": "2026-04-08T01:05:22.147Z",
+    "roundFinalized": "2026-04-08T01:15:12.344Z"
+  }
+}

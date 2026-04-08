@@ -1,0 +1,273 @@
+{
+  "description": "Entry counts per participant across all rounds. If a participant won a round, their entry count drops by 1 in subsequent rounds because the single winning entry is removed.",
+  "total_participants": 24,
+  "participants": {
+    "P-954285": {
+      "round_1": {
+        "entries": 20
+      },
+      "round_2": {
+        "entries": 20
+      },
+      "round_3": {
+        "entries": 20
+      }
+    },
+    "P-694331": {
+      "round_1": {
+        "entries": 20
+      },
+      "round_2": {
+        "entries": 20
+      },
+      "round_3": {
+        "entries": 20
+      }
+    },
+    "P-619490": {
+      "round_1": {
+        "entries": 1670
+      },
+      "round_2": {
+        "entries": 1670
+      },
+      "round_3": {
+        "entries": 1670
+      }
+    },
+    "P-370106": {
+      "round_1": {
+        "entries": 80
+      },
+      "round_2": {
+        "entries": 80
+      },
+      "round_3": {
+        "entries": 80
+      }
+    },
+    "P-115876": {
+      "round_1": {
+        "entries": 10
+      },
+      "round_2": {
+        "entries": 10
+      },
+      "round_3": {
+        "entries": 10
+      }
+    },
+    "P-861126": {
+      "round_1": {
+        "entries": 1190
+      },
+      "round_2": {
+        "entries": 1190
+      },
+      "round_3": {
+        "entries": 1190
+      }
+    },
+    "P-675256": {
+      "round_1": {
+        "entries": 80
+      },
+      "round_2": {
+        "entries": 80
+      },
+      "round_3": {
+        "entries": 80
+      }
+    },
+    "P-289506": {
+      "round_1": {
+        "entries": 11960
+      },
+      "round_2": {
+        "entries": 11960,
+        "won": true
+      },
+      "round_3": {
+        "entries": 11959
+      }
+    },
+    "P-747959": {
+      "round_1": {
+        "entries": 30
+      },
+      "round_2": {
+        "entries": 30
+      },
+      "round_3": {
+        "entries": 30
+      }
+    },
+    "P-541989": {
+      "round_1": {
+        "entries": 50
+      },
+      "round_2": {
+        "entries": 50
+      },
+      "round_3": {
+        "entries": 50
+      }
+    },
+    "P-171470": {
+      "round_1": {
+        "entries": 200
+      },
+      "round_2": {
+        "entries": 200
+      },
+      "round_3": {
+        "entries": 200
+      }
+    },
+    "P-266311": {
+      "round_1": {
+        "entries": 4000,
+        "won": true
+      },
+      "round_2": {
+        "entries": 3999
+      },
+      "round_3": {
+        "entries": 3999
+      }
+    },
+    "P-318367": {
+      "round_1": {
+        "entries": 50
+      },
+      "round_2": {
+        "entries": 50
+      },
+      "round_3": {
+        "entries": 50
+      }
+    },
+    "P-217455": {
+      "round_1": {
+        "entries": 2225
+      },
+      "round_2": {
+        "entries": 2225
+      },
+      "round_3": {
+        "entries": 2225,
+        "won": true
+      }
+    },
+    "P-103810": {
+      "round_1": {
+        "entries": 20
+      },
+      "round_2": {
+        "entries": 20
+      },
+      "round_3": {
+        "entries": 20
+      }
+    },
+    "P-756480": {
+      "round_1": {
+        "entries": 40
+      },
+      "round_2": {
+        "entries": 40
+      },
+      "round_3": {
+        "entries": 40
+      }
+    },
+    "P-565230": {
+      "round_1": {
+        "entries": 10
+      },
+      "round_2": {
+        "entries": 10
+      },
+      "round_3": {
+        "entries": 10
+      }
+    },
+    "P-705281": {
+      "round_1": {
+        "entries": 30
+      },
+      "round_2": {
+        "entries": 30
+      },
+      "round_3": {
+        "entries": 30
+      }
+    },
+    "P-963936": {
+      "round_1": {
+        "entries": 2155
+      },
+      "round_2": {
+        "entries": 2155
+      },
+      "round_3": {
+        "entries": 2155
+      }
+    },
+    "P-566407": {
+      "round_1": {
+        "entries": 70
+      },
+      "round_2": {
+        "entries": 70
+      },
+      "round_3": {
+        "entries": 70
+      }
+    },
+    "P-124367": {
+      "round_1": {
+        "entries": 150
+      },
+      "round_2": {
+        "entries": 150
+      },
+      "round_3": {
+        "entries": 150
+      }
+    },
+    "P-857615": {
+      "round_1": {
+        "entries": 50
+      },
+      "round_2": {
+        "entries": 50
+      },
+      "round_3": {
+        "entries": 50
+      }
+    },
+    "P-631519": {
+      "round_1": {
+        "entries": 10
+      },
+      "round_2": {
+        "entries": 10
+      },
+      "round_3": {
+        "entries": 10
+      }
+    },
+    "P-450231": {
+      "round_1": {
+        "entries": 20
+      },
+      "round_2": {
+        "entries": 20
+      },
+      "round_3": {
+        "entries": 20
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "roundNumber": 1,
+  "prize": "Annapolis",
+  "network": "polygon",
+  "contract": {
+    "address": "0xA3770c96d4FC0f5A3233432aCD48883B3c746383",
+    "url": "https://polygonscan.com/address/0xA3770c96d4FC0f5A3233432aCD48883B3c746383"
+  },
+  "transactions": {
+    "createRound": {
+      "hash": "0x4d0f19fe15b82dad3a5365e7b563894b1fd834c3362abda0c7c25af32d3f575c",
+      "url": "https://polygonscan.com/tx/0x4d0f19fe15b82dad3a5365e7b563894b1fd834c3362abda0c7c25af32d3f575c"
+    },
+    "requestRandomness": {
+      "hash": "0xb53ec95afe83a23c0844bc2912ce2b1a3ac14380bb4f5e68d79f68097bcbf41b",
+      "url": "https://polygonscan.com/tx/0xb53ec95afe83a23c0844bc2912ce2b1a3ac14380bb4f5e68d79f68097bcbf41b"
+    },
+    "fulfillRandomness": {
+      "hash": "0x3c2f35d1730e6dc10a87b23919de3f8cc02f03f373ddb727adc740c27aa154cc",
+      "url": "https://polygonscan.com/tx/0x3c2f35d1730e6dc10a87b23919de3f8cc02f03f373ddb727adc740c27aa154cc"
+    },
+    "finalize": {
+      "hash": "0x839687ead80cd71e69c8063d960b5c2eb310e7a5b3f35cd90aaff16d35601f9e",
+      "url": "https://polygonscan.com/tx/0x839687ead80cd71e69c8063d960b5c2eb310e7a5b3f35cd90aaff16d35601f9e"
+    }
+  },
+  "merkleTree": {
+    "root": "0x8cdd15a1eb215f7f7bac09f19967aff3a3838a30cf4c953298730f653f7aad00",
+    "totalEntries": 24140,
+    "ipfsCid": "bafybeiagemflduyuwastya7c3bpi67wlh7rr23s7iahbpqzseglz7f36c4",
+    "ipfsUrl": "https://gateway.pinata.cloud/ipfs/bafybeiagemflduyuwastya7c3bpi67wlh7rr23s7iahbpqzseglz7f36c4"
+  },
+  "winnerSelection": {
+    "vrfRandomness": "77910969391983188316058106295961238543518205584490715411241106990180558547843",
+    "winnerEntryId": 22263,
+    "formula": "winner_entry_id = randomness % total_entries",
+    "verification": "VERIFIED"
+  },
+  "winner": {
+    "participantId": "P-266311",
+    "emailHash": "0xe10a21593b6b37da79ef567a2c8c89acd3c4d01c85af24643a97cb3f498cf8dc",
+    "walletHash": "0xf62c5bb92c7c6aa9a99b2cfedc74bef89c08562b13698c14545a84f941e9006f",
+    "source": "PAID",
+    "entryTimestamp": "2026-03-13T17:53:39.342Z"
+  },
+  "timestamps": {
+    "rootPublished": "2026-04-08T00:53:49.315Z",
+    "roundFinalized": "2026-04-08T01:00:24.924Z"
+  }
+}

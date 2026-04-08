@@ -1,0 +1,15 @@
+{
+  "name": "sweepstakes-verification-scripts",
+  "version": "1.0.0",
+  "description": "Standalone scripts to verify My Earth Meta sweepstakes results",
+  "scripts": {
+    "verify-winner": "npx ts-node verify-winner.ts",
+    "verify-integrity": "npx ts-node verify-integrity.ts"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0",
+    "merkletreejs": "^0.4.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}

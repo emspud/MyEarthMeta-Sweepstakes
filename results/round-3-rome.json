@@ -1,0 +1,50 @@
+{
+  "roundNumber": 3,
+  "prize": "Rome",
+  "network": "polygon",
+  "contract": {
+    "address": "0xA3770c96d4FC0f5A3233432aCD48883B3c746383",
+    "url": "https://polygonscan.com/address/0xA3770c96d4FC0f5A3233432aCD48883B3c746383"
+  },
+  "transactions": {
+    "createRound": {
+      "hash": "0xfec74515be9f6b0f475c24d75f1619d76a546d178e0d78c4f3742f751597ebfb",
+      "url": "https://polygonscan.com/tx/0xfec74515be9f6b0f475c24d75f1619d76a546d178e0d78c4f3742f751597ebfb"
+    },
+    "requestRandomness": {
+      "hash": "0xd63bef1adfb943a0953c16673ac1038f6abda9da60598e26f50545a02c735e46",
+      "url": "https://polygonscan.com/tx/0xd63bef1adfb943a0953c16673ac1038f6abda9da60598e26f50545a02c735e46"
+    },
+    "fulfillRandomness": {
+      "hash": "0x97f28488f1a4eda79e3b0068cf4c2a9aca76b5cb21b1067cd755561896f84a92",
+      "url": "https://polygonscan.com/tx/0x97f28488f1a4eda79e3b0068cf4c2a9aca76b5cb21b1067cd755561896f84a92"
+    },
+    "finalize": {
+      "hash": "0x605ed51406e1d8553f52966a0cf59e8763f13ca9bdcaccc2ae251bded02ac777",
+      "url": "https://polygonscan.com/tx/0x605ed51406e1d8553f52966a0cf59e8763f13ca9bdcaccc2ae251bded02ac777"
+    }
+  },
+  "merkleTree": {
+    "root": "0x3f32d4343f00df4987f7c162fd4239b9e8c96217689dcc64652fb281b0cd26f9",
+    "totalEntries": 24138,
+    "ipfsCid": "bafybeiayg4xsgxerjbmxkzumpqxbsfb2jxkhdazf34jjrq2tp5dqgvludy",
+    "ipfsUrl": "https://gateway.pinata.cloud/ipfs/bafybeiayg4xsgxerjbmxkzumpqxbsfb2jxkhdazf34jjrq2tp5dqgvludy"
+  },
+  "winnerSelection": {
+    "vrfRandomness": "73428123301150672329652050030317287723616884492153955926048986092200698056601",
+    "winnerEntryId": 3039,
+    "formula": "winner_entry_id = randomness % total_entries",
+    "verification": "VERIFIED"
+  },
+  "winner": {
+    "participantId": "P-217455",
+    "emailHash": "0x58c9d77fa87681a6f0f72b0143ede80dad220f9eb735669a5a6cdb2237fcfdac",
+    "walletHash": "0xfbb5bf314624f8d22dd02508c0db9cef0f2f3a018d75d75858224d5524906b61",
+    "source": "PAID",
+    "entryTimestamp": "2026-02-01T21:46:30.933Z"
+  },
+  "timestamps": {
+    "rootPublished": "2026-04-08T01:18:26.079Z",
+    "roundFinalized": "2026-04-08T01:22:31.813Z"
+  }
+}
